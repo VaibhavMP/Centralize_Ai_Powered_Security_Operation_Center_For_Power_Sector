@@ -74,19 +74,6 @@ export const Navbar: React.FC<NavbarProps> = ({ activePage, onNavigate, apiOnlin
               >
                 GRID<span style={{ color: "#e50914" }}>SOC</span>
               </span>
-              <span
-                className="font-mono-code"
-                style={{
-                  fontSize: "0.68rem",
-                  padding: "2px 7px",
-                  borderRadius: 6,
-                  background: "rgba(229,9,20,0.18)",
-                  border: "1px solid rgba(229,9,20,0.45)",
-                  color: "#ff858d",
-                }}
-              >
-                PRJ_223
-              </span>
             </div>
             <div style={{ fontSize: "0.72rem", color: "var(--nf-text-muted)" }}>
               Power Sector AI Security Operations Centre

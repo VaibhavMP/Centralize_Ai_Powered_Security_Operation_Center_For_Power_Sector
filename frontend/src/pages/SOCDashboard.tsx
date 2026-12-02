@@ -84,7 +84,7 @@ export const SOCDashboard: React.FC<SOCDashboardProps> = ({ onNavigate }) => {
           >
             Unified Operational Technology (OT) security monitoring, Isolation Forest &amp; Random
             Forest protocol threat detection, SQLite-backed incident prioritisation, and
-            evidence-grounded LLM triage for critical substation infrastructure (PRJ_223 • SDG 9 &amp; 16).
+            evidence-grounded LLM triage for critical substation infrastructure (SDG 9 &amp; 16).
           </p>
 
           <div style={{ display: "flex", flexWrap: "wrap", gap: 12 }}>

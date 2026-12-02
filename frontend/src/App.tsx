@@ -45,7 +45,7 @@ export const App: React.FC = () => {
           color: "var(--nf-text-muted)",
         }}
       >
-        PRJ_223 • Centralised AI-Powered SOC for Power Sector • CEA Cyber Security Guidelines (2021) • SDG 9 &amp; SDG 16 • Offline Controlled Log-Import Prototype
+        Centralised AI-Powered SOC for Power Sector • CEA Cyber Security Guidelines (2021) • SDG 9 &amp; SDG 16 • Offline Controlled Log-Import Prototype
       </footer>
     </div>
   );
